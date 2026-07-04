@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>User List Example via API</title>
+    <style>table{padding: 20px; border-color: antiquewhite;}
+        th, td {
+        border: 2px solid #362cc6; /* Light grey border */
+        padding: 12px;
+        text-align: center;
+        background-color: rgb(196, 249, 255);
+        border-radius: 20px;
+      }
+    </style> 
+  </head>
+  <body>
+    <h2>User List</h2>
+    <button onclick="loadUsersviaAxios()">Load user with Axios</button>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>City</th>
+          <th>Geo: lat</th>
+          <th>Geo. lng</th>
+          <th>Phone</th>
+          <th>Website</th>
+        </tr>
+      </thead>
+      <tbody id="userTable"></tbody>
+    </table>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.15.2/dist/axios.min.js"></script>
+  </body>
+</html>

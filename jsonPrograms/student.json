@@ -1,0 +1,39 @@
+{
+    "students":[
+
+    {
+    "name": "Rahul",
+    "age": 21,
+    "course": "CS",
+    "marks": 12.32,
+    "address":{
+        "house": "Kanasu 12",
+        "Street": "4th cross"
+    }
+    },
+
+    {
+    "name": "Rahul",
+    "age": 21,
+    "course": "CS",
+    "marks": 12.32,
+    "address":{
+        "house": "Kanasu 12",
+        "Street": "4th cross"
+    }
+    },
+
+    {
+    "name": "Rahul",
+    "age": 21,
+    "course": "CS",
+    "marks": 12.32,
+    "address":{
+        "house": "Kanasu 12",
+        "Street": "4th cross"
+    }
+}
+
+]
+
+}

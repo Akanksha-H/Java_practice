@@ -1,0 +1,43 @@
+Signature-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: xVWI2RZgXWgA1hzJ19X/mGhc2tDQqd1X6k94YrfmjIM=
+SHA-256-Digest-Manifest-Main-Attributes: 7yNjzyXVfjX8u6H59bEIdwZqIChUpEd
+ Xh1s/6dl550s=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestListener$Assumpti
+ onFailedTestIdentifier.class
+SHA-256-Digest: sYx2LxDnHGYT/IAPSagenUX7GZWTRW6kCEe0l94j8A8=
+
+Name: about.html
+SHA-256-Digest: ncO+WCNUIJ0JLCOl/ot53yopwTqvvtVu0qSgblesdYo=
+
+Name: org/eclipse/jdt/internal/junit6/runner/FailuresFirstMethodOrderer$
+ 1.class
+SHA-256-Digest: YKGd06kU3mDMKnXBIkrR9KxrSICxPUK8I5ibreDbgvQ=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestListener$IgnoredT
+ estIdentifier.class
+SHA-256-Digest: 6LK12N4Iudh8KtxHuBHVtvRjc/H5Y9aMhKb7vWiVSak=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestLoader.class
+SHA-256-Digest: u9qJTTAPpZa+47aQCgN5Hty+O4Q2i5z3UoBvga85278=
+
+Name: org/eclipse/jdt/internal/junit6/runner/FailuresFirstMethodOrderer.
+ class
+SHA-256-Digest: jR+ytSZJaBzE3eFJ52JTjqPso2u9LBxeaDEPz/BqZWs=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestReference.class
+SHA-256-Digest: s1xIJ8iRVkR8mg3yIuKT85rtGOg9YwTx6CjB/2xdAfQ=
+
+Name: plugin.properties
+SHA-256-Digest: PES5mkiHGNukBaKdjoakhBx218laum8l3Unh67idZfI=
+
+Name: .api_description
+SHA-256-Digest: Y099S66m/zJIzCW6BIq7UYnJY2pMnjcQi2+zBuAn9Ps=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6Identifier.class
+SHA-256-Digest: 0mVLFrUHTy0pI5UXNM748aJyHagw+afE5WKRxF8tFFM=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestListener.class
+SHA-256-Digest: iSiZM61nl6xGphVwAi1ikJnx4kjyf74EUg1wNpzQ17I=
+

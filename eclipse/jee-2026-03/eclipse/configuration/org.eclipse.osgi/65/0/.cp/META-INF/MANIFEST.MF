@@ -1,0 +1,52 @@
+Manifest-Version: 1.0
+Build-Date: 2026-02-15
+Build-Revision: 36e3253b726fa13cb9a1d29e94b9119575078c4a
+Build-Time: 14:31:59.254+0100
+Built-By: JUnit Team
+Bundle-ManifestVersion: 2
+Bundle-Name: JUnit Platform Launcher
+Bundle-SymbolicName: junit-platform-launcher
+Bundle-Version: 6.0.3
+Created-By: 25.0.2 (Eclipse Adoptium 25.0.2+10-LTS)
+Export-Package: org.junit.platform.launcher;version="6.0.3";status=STA
+ BLE;uses:="org.apiguardian.api,org.jspecify.annotations,org.junit.pla
+ tform.commons,org.junit.platform.engine,org.junit.platform.engine.rep
+ orting,org.junit.platform.engine.support.store",org.junit.platform.la
+ uncher.core;version="6.0.3";status=STABLE;uses:="org.apiguardian.api,
+ org.junit.platform.commons,org.junit.platform.engine,org.junit.platfo
+ rm.engine.reporting,org.junit.platform.engine.support.store,org.junit
+ .platform.launcher",org.junit.platform.launcher.jfr;version="6.0.3";s
+ tatus=INTERNAL;mandatory:=status;uses:="org.apiguardian.api,org.junit
+ .platform.launcher",org.junit.platform.launcher.listeners;version="6.
+ 0.3";status=STABLE;uses:="org.apiguardian.api,org.jspecify.annotation
+ s,org.junit.platform.engine,org.junit.platform.launcher",org.junit.pl
+ atform.launcher.listeners.discovery;version="6.0.3";status=STABLE;use
+ s:="org.apiguardian.api,org.junit.platform.launcher",org.junit.platfo
+ rm.launcher.listeners.session;version="6.0.3";status=INTERNAL;mandato
+ ry:=status;uses:="org.apiguardian.api,org.junit.platform.launcher",or
+ g.junit.platform.launcher.tagexpression;version="6.0.3";status=INTERN
+ AL;mandatory:=status;uses:="org.apiguardian.api,org.jspecify.annotati
+ ons,org.junit.platform.engine"
+Implementation-Title: junit-platform-launcher
+Implementation-Vendor: junit.org
+Implementation-Version: 6.0.3
+Import-Package: org.apiguardian.api;resolution:=optional;version="[1.1
+ ,2)",org.jspecify.annotations;resolution:=optional;version="[1.0,2)",
+ org.junit.platform.commons.logging;status=INTERNAL;version="[6.0,7)",
+ jdk.jfr;resolution:=optional,org.junit.platform.commons;version="[6.0
+ ,7)",org.junit.platform.commons.function;version="[6.0,7)",org.junit.
+ platform.commons.support;version="[6.0,7)",org.junit.platform.commons
+ .util;version="[6.0,7)";status=INTERNAL,org.junit.platform.engine;ver
+ sion="[6.0,7)",org.junit.platform.engine.discovery;version="[6.0,7)",
+ org.junit.platform.engine.reporting;version="[6.0,7)",org.junit.platf
+ orm.engine.support.descriptor;version="[6.0,7)",org.junit.platform.en
+ gine.support.store;version="[6.0,7)",org.junit.platform.launcher;vers
+ ion="[6.0,7)",org.junit.platform.launcher.listeners;version="[6.0,7)"
+ ,org.junit.platform.launcher.listeners.discovery;version="[6.0,7)"
+Provide-Capability: org.junit.platform.launcher;org.junit.platform.lau
+ ncher=junit-platform-launcher;version:Version="6.0.3"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=17))"
+Specification-Title: junit-platform-launcher
+Specification-Vendor: junit.org
+Specification-Version: 6.0.3
+

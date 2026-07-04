@@ -1,0 +1,63 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.5
+Build-Jdk-Spec: 21
+Automatic-Module-Name: org.eclipse.jdt.junit6.runtime
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-Vendor: %providerName
+Bundle-SymbolicName: org.eclipse.jdt.junit6.runtime;singleton:=true
+Bundle-Version: 1.0.100.v20251218-1345
+Bundle-Localization: plugin
+Export-Package: org.eclipse.jdt.internal.junit6.runner;x-internal:=true
+Require-Bundle: org.eclipse.jdt.junit.runtime;bundle-version="[3.5.0,4.0
+ .0)",junit-jupiter-api;bundle-version="[6.0.0,7.0.0)",junit-jupiter-eng
+ ine;bundle-version="[6.0.0,7.0.0)",junit-jupiter-params;bundle-version=
+ "[6.0.0,7.0.0)",org.opentest4j;bundle-version="[1.3.0,2.0.0)",junit-pla
+ tform-commons;bundle-version="[6.0.0,7.0.0)",junit-platform-engine;bund
+ le-version="[6.0.0,7.0.0)",junit-platform-launcher;bundle-version="[6.0
+ .0,7.0.0)",junit-platform-suite-api;bundle-version="[6.0.0,7.0.0)",juni
+ t-platform-suite-engine;bundle-version="[6.0.0,7.0.0)",org.apiguardian.
+ api;bundle-version="[1.1.2,2.0.0)",org.junit;bundle-version="[4.12.0,5.
+ 0.0)"
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-jdt/eclipse
+ .jdt.ui.git;path="org.eclipse.jdt.junit6.runtime";tag="I20251218-1800";
+ commitId=aa34e3738f994bbd0480797b9ff3f1c24a76639e
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestListener$Assumpti
+ onFailedTestIdentifier.class
+SHA-256-Digest: TrerKk6QtLs8wqWIirkDru7Xwx0XhxLmgyyCP1FKCc8=
+
+Name: about.html
+SHA-256-Digest: 7mbS+ztMDS7S5/aYvJ7U49bPd/pcr0CtAylhJdsaxfA=
+
+Name: org/eclipse/jdt/internal/junit6/runner/FailuresFirstMethodOrderer$
+ 1.class
+SHA-256-Digest: itSC+Rjucx6XN2c0vDg/138u9u7vvOLobhiP6QdOdk0=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestListener$IgnoredT
+ estIdentifier.class
+SHA-256-Digest: 0rfqjkEVVSZovNQyDvHctlhymejR9XQp5WM4oJ1bF9Y=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestLoader.class
+SHA-256-Digest: arn6uuPbY8vBp/mkGnrlY80r6KHNfj/E0bKwL8LJiL8=
+
+Name: org/eclipse/jdt/internal/junit6/runner/FailuresFirstMethodOrderer.
+ class
+SHA-256-Digest: WR2xnZzjTUVmWq5NGm/mFlmxpgoNmVWIOoFNDU+9hSc=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestReference.class
+SHA-256-Digest: b1DQkqXTq0Gsmkqph31dvhlOX/Ym516snTfWJZcVq4A=
+
+Name: plugin.properties
+SHA-256-Digest: HQaFRja0zVFqFmQc0FW12w/txmy43GzI0Xi3rgktjxs=
+
+Name: .api_description
+SHA-256-Digest: K2EE4/SH754rb1nHcpRhf6qNm86SCZKLT6+yV1OILNQ=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6Identifier.class
+SHA-256-Digest: MZVNz4RpZjPP/qDLBKI4ZhEUPG7xsNMzCTRqTIDGdL8=
+
+Name: org/eclipse/jdt/internal/junit6/runner/JUnit6TestListener.class
+SHA-256-Digest: Xj+Y329BsoLPEQewYtafOf4LPEIgNc1fGeeF5wvlin8=
+
